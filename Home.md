@@ -1,4 +1,4 @@
-## Commit message convention
+## Git Commit Message Convention
 
 ### 1. 커밋 유형 지정
 
