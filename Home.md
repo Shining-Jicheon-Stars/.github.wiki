@@ -1,3 +1,5 @@
+## Commit message convention
+
 ### 1. 커밋 유형 지정
 
 - 커밋 유형은 영어 대문자로 작성하기
